@@ -24,3 +24,26 @@
 # Write your code below this line
 
 
+
+age = int(input("What is your age? "))
+student = input("Are you a student? (Yes/No)")
+ticket_price = None
+
+if student == "Yes":
+    student = True
+elif student == "No":
+    student = False
+
+
+
+if age<=5:
+    ticket_price = 0
+elif age>=5 and age<=12 or age>=65:
+    ticket_price = 8
+elif student == True:
+    ticket_price = 10
+else:
+    ticket_price = 12
+
+
+print(f"Ticket Price: {ticket_price}")
