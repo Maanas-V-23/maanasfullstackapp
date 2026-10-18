@@ -16,4 +16,7 @@
 # ------------------------------------------------------------
 # Write your code below this line
 
+name = input("Your name: ")
+city = input("Your city: ")
+print(f"Hello {name} from {city}!")
 

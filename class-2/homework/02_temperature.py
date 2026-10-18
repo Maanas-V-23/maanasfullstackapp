@@ -22,3 +22,17 @@
 # Write your code below this line
 
 
+def convert_fahr(x):
+    x = x*9
+    x = x/5
+    x += 32
+    return x
+celsius_degrees = float(input("Celsius: "))
+fahrenheit_degrees = convert_fahr(celsius_degrees)
+print(f"{celsius_degrees} degrees Celsius is {fahrenheit_degrees} degrees Fahrenheit")
+if celsius_degrees >= 30:
+    print("hot")
+elif celsius_degrees <= 10:
+    print("cold")
+else:
+    print("nice")

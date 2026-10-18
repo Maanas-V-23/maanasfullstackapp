@@ -18,4 +18,19 @@
 # ------------------------------------------------------------
 # Write your code below this line
 
+secret = 7
+guess = int(input("Guess a number: "))
+tries = 0
 
+while secret:
+    if guess > 7:
+        print("Too high")
+    elif guess < 7:
+        print("Too low")
+    else:
+        tries += 1
+        print(f"Correct! You took {tries} tries")
+        break
+    tries += 1
+    guess = int(input("Guess a number: "))
+    

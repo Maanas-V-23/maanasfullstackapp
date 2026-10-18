@@ -24,4 +24,24 @@
 # ------------------------------------------------------------
 # Write your code below this line
 
+def is_even(n):
+    if (n % 2) != 0:
+        return False
+    elif (n % 2) == 0:
+        return True
 
+for i in range(1, 21):
+    if is_even(i) == False:
+        continue
+    elif i > 14:
+        break
+    elif is_even(i) == True:
+        print(i)
+i = 3
+while i <= 3:
+    print(i)
+    i -= 1
+    if i == 1:
+            print(i)
+            break
+print("Liftoff!")
