@@ -28,12 +28,26 @@
 #   /evens/1           {"limit":1,"evens":[]}
 #   /is-even/abc       422 error
 # ------------------------------------------------------------
-from fastapi import FastAPI
-
-app = FastAPI()
-
 # POSTMAN: once you write the routes, call them (fastapi dev <this file> must be running):
 #   GET    http://127.0.0.1:8000/is-even/4
 #   GET    http://127.0.0.1:8000/evens/10
 # Write your code below this line
+
+from fastapi import FastAPI
+
+app = FastAPI()
+
+
+@app.get("/is-even/{n}")
+def even(n:int):
+    return {"n": n, "even": n % 2 == 0}
+
+@app.get("/evens/{limit}")
+def evens(limit:int):
+    evens = []
+    for i in range(limit+1):
+        if i % 2 == 0:
+            evens.append(i)
+
+    return {"limit": limit, "evens": evens }
 

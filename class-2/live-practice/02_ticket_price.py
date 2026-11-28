@@ -25,25 +25,25 @@
 
 
 
-age = int(input("What is your age? "))
-student = input("Are you a student? (Yes/No)")
-ticket_price = None
+age = int(input("What is your age? ")) #It asks for age and then it transforms it into an integer
+student = input("Are you a student? (Yes/No)") # It asks for if you're a student (yes/no)
+ticket_price = None #Placeholder
 
-if student == "Yes":
+if student == "Yes": #If Student is "Yes", then it sets Student to True (Boolean)
     student = True
-elif student == "No":
+elif student == "No": #If Student is "No", then it sets student to False (Boolean)
     student = False
 
 
 
-if age<=5:
+if age<5: #if age is less than 5, ticket price is 0
     ticket_price = 0
-elif age>=5 and age<=12 or age>=65:
+elif age>=5 and age<=12 or age>=65: # if age is greater than or equal to 5 and age is less than or equal to 12 or age greater than or equal to 65 ticket price is 8
     ticket_price = 8
-elif student == True:
+elif student == True: # If student is true, then ticket price is ten
     ticket_price = 10
-else:
+else: #if anything else/anyone else ticket price is 12
     ticket_price = 12
 
 
-print(f"Ticket Price: {ticket_price}")
+print(f"Ticket Price: ${ticket_price}") #Prints ticket price

@@ -25,12 +25,35 @@
 #   /temperature?celsius=0                   {"celsius":0.0,"fahrenheit":32.0,"feeling":"Cold"}
 #   /temperature                             422 error (celsius is required)
 # ------------------------------------------------------------
-from fastapi import FastAPI
-
-app = FastAPI()
-
 # POSTMAN: once you write the routes, call them (fastapi dev <this file> must be running):
 #   GET    http://127.0.0.1:8000/temperature?celsius=35
 #   GET    http://127.0.0.1:8000/temperature?celsius=20
 # Write your code below this line
+
+from fastapi import FastAPI
+
+app = FastAPI()
+
+def c_to_f(celsius):
+    return celsius * 9 / 5 + 32
+
+# 2. Add the route  GET /temperature  with a float query parameter celsius.
+# 3. Return a dict with celsius, fahrenheit and feeling. The feeling is "Hot"
+#    if celsius is above 30, "Cold" if it is below 10, otherwise "Nice".
+
+
+#{"celsius": 12, "fahrenheit": 53, "feeling": "Nice"}
+
+@app.get("/temperature/")
+def temperature(celsius:float):
+    fahrenheit = c_to_f(celsius)
+    feeling = ""
+    if celsius > 30:
+        feeling = "Hot"
+    elif celsius < 10:
+        feeling = "Cold"
+    else:
+        feeling = "Nice"
+    return {"celsius": celsius, "fahrenheit": fahrenheit, "feeling": feeling}
+
 
