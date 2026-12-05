@@ -1,0 +1,51 @@
+Project: Linktree clone portfolio page
+
+Last updated: 2026-12-04
+
+Current status:
+- The React/Vite MVP is implemented in the portfolio folder, outside docs.
+- The project documents have been preserved in docs.
+- docs/APP.md contains the broader project brief.
+- docs/MVP.md defines the reduced first-release scope.
+- docs/BUILD.md contains the implementation specification.
+- The Class 5 source was found under class-5/docs/lecture/04_javascript; there is no docs/old-site folder in this workspace.
+- The app uses the legacy profile text and an illustrated avatar placeholder. Replace these with final profile content and a personal photo when available.
+- The social links and email address are sample destinations that still need the owner's actual URLs.
+- Dependencies have been installed with npm.
+- Verification completed: all 3 Vitest tests pass, and the Vite production build succeeds.
+
+Conversation summary:
+- The user is rebuilding a Linktree clone from the Class 5 page.
+- Project documents and continuity notes belong in docs; keep this file free of passwords and private details.
+- docs/APP.md describes the broad application, docs/MVP.md limits the first version, and docs/BUILD.md contains the build and verification instructions.
+- The MVP includes the profile, icon links, dark/light mode, and a responsive phone-friendly layout.
+- This turn implemented the MVP and installed dependencies, then ran tests and a production build.
+
+Decisions:
+- Use React with Vite, plain JavaScript/JSX, and npm.
+- Use react-icons; keep the link definitions centralized in src/data/links.js.
+- Keep each meaningful UI component in its own file and use separate component stylesheets.
+- Use no backend, database, API, or server framework.
+- Use Vitest 5 with a few focused tests and provide a README for setup and use.
+- Use the Class 5 page as the behavior and visual reference.
+- Add a comment above each function and short comments at important code sections.
+- Persist an explicit theme selection; if none is saved, use the system preference.
+- Defer animations, custom cursor, and QR code until a later phase.
+- No implementation code is included in docs/APP.md or docs/MVP.md.
+
+Implementation and verification:
+- Profile content is in src/data/profile.js and uses the original sample name, role, and biography.
+- The avatar illustration is at public/images/avatar.svg; replace it with a personal photo when ready.
+- Sample link destinations are in src/data/links.js and should be replaced before publishing.
+- Theme behavior is implemented in src/hooks/useTheme.js.
+- README.md describes installation, development, tests, production build, and content editing on macOS and Windows.
+- npm install completed successfully.
+- npm test passed: 1 test file and 3 tests (Vitest 5.1.2).
+- npm run build succeeded (Vite 8.4.1).
+
+What comes next:
+- Replace the sample social URLs and placeholder email with the owner's actual link destinations.
+- Replace the illustrated avatar with the preferred profile photo.
+- In this folder, run npm run dev; on Windows PowerShell use npm.cmd run dev. Open the URL Vite prints, usually http://localhost:5173.
+- Manually check the page on a phone and macOS/Safari when available; automated tests and production build already pass.
+- Add animations, a custom cursor, or a QR code only in a later phase if requested.
